@@ -1,0 +1,26 @@
+{
+    "dat_urls": [
+        {
+            "name": "v2fly",
+            "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/release/dlc.dat"
+        }
+    ],
+    "dat_files_directory":"",
+    "rules_filepath": "/home/test/Projects/dat2rules/rules2.yaml",
+    "rules": [
+        {
+            "type": "DOMAIN-SUFFIX",
+            "values": [
+                "2ip.ru"
+            ],
+            "outbound": "proxy"
+        },
+        {
+            "type": "DAT",
+            "values": [
+                "v2fly:youtube"
+            ],
+            "outbound": "proxy"
+        }
+    ]
+}
